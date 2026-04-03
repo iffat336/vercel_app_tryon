@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #131313;
+  color: #e5e2e1;
+  font-family: "Manrope", "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(157, 133, 255, 0.32);
+  color: #f7f4ff;
+}
+
+.font-display {
+  font-family: "Inter", "Arial Narrow", sans-serif;
+}
+
+.editorial-shell {
+  margin-inline: auto;
+  max-width: 1440px;
+  padding-inline: clamp(1.25rem, 2.8vw, 2.75rem);
+}
+
+.editorial-panel {
+  background: rgba(28, 27, 27, 0.94);
+  border: 1px solid rgba(72, 69, 83, 0.18);
+  box-shadow: 0 40px 100px -44px rgba(14, 14, 14, 0.95);
+}
+
+.editorial-kicker {
+  font-family: "Inter", "Arial Narrow", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.lavender-text {
+  color: #cbbeff;
+}
+
+.lavender-gradient {
+  background: linear-gradient(135deg, #cbbeff 0%, #9d85ff 100%);
+}
